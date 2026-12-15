@@ -1,0 +1,7 @@
+logs/
+*.mcaddon
+*.mcpack
+__pycache__/
+
+# local editor settings (contain machine-specific paths)
+.vscode/

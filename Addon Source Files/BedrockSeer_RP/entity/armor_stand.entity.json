@@ -1,0 +1,265 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "minecraft:armor_stand",
+   "min_engine_version": "1.8.0",
+   "materials": {
+    "default": "armor_stand",
+    "overlay": "asm_overlay",
+    "npc": "npc",
+    "entity": "entity",
+    "tech": "asm_tech"
+   },
+   "textures": {
+    "default": "textures/entity/armor_stand",
+    "chunk": "textures/chunk_outer",
+    "compass": "textures/compass",
+    "num_0": "textures/num_0",
+    "num_1": "textures/num_1",
+    "num_2": "textures/num_2",
+    "num_3": "textures/num_3",
+    "num_4": "textures/num_4",
+    "num_5": "textures/num_5",
+    "num_6": "textures/num_6",
+    "num_7": "textures/num_7",
+    "num_8": "textures/num_8",
+    "num_9": "textures/num_9",
+    "fps": "textures/fps",
+    "guardian": "textures/asm_tech/guardian",
+    "witch": "textures/asm_tech/witch",
+    "outpost_w": "textures/asm_tech/outpost_w",
+    "outpost_e": "textures/asm_tech/outpost_e",
+    "outpost_n": "textures/asm_tech/outpost_n",
+    "outpost_s": "textures/asm_tech/outpost_s",
+    "spider": "textures/asm_tech/spider",
+    "treasure": "textures/asm_tech/treasure",
+    "sugarcane": "textures/asm_tech/sugarcane",
+    "crop": "textures/asm_tech/crop",
+    "torch": "textures/asm_tech/torch",
+    "slime": "textures/asm_tech/slime",
+    "sphere_inner": "textures/sphere_inner",
+    "sphere_outer": "textures/sphere_outer"
+   },
+   "animations": {
+    "default_pose": "animation.armor_stand.default_pose",
+    "no_pose": "animation.armor_stand.no_pose",
+    "solemn_pose": "animation.armor_stand.solemn_pose",
+    "athena_pose": "animation.armor_stand.athena_pose",
+    "brandish_pose": "animation.armor_stand.brandish_pose",
+    "honor_pose": "animation.armor_stand.honor_pose",
+    "entertain_pose": "animation.armor_stand.entertain_pose",
+    "salute_pose": "animation.armor_stand.salute_pose",
+    "riposte_pose": "animation.armor_stand.riposte_pose",
+    "zombie_pose": "animation.armor_stand.zombie_pose",
+    "cancan_a_pose": "animation.armor_stand.cancan_a_pose",
+    "cancan_b_pose": "animation.armor_stand.cancan_b_pose",
+    "hero_pose": "animation.armor_stand.hero_pose",
+    "wiggle": "animation.armor_stand.wiggle",
+    "controller.pose": "controller.animation.armor_stand.pose",
+    "controller.wiggling": "controller.animation.armor_stand.wiggle",
+    "holding_heavy_core": "animation.armor_stand.holding_heavy_core",
+    "controller.holding_heavy_core": "controller.animation.armor_stand.holding_heavy_core",
+    "asm_guardian": "animation.asm.guardian",
+    "asm_witch": "animation.asm.witch",
+    "asm_outpost": "animation.asm.outpost",
+    "asm_treasure": "animation.asm.treasure",
+    "asm_slime": "animation.asm.slime",
+    "slime_calc": "controller.animation.asm.slime",
+    "asm_chunk": "animation.asm.chunk_follow",
+    "asm_compass": "animation.asm.compass_follow",
+    "asm_sphere": "animation.asm.sphere_spin",
+    "asm_fps": "animation.asm.fps_spin"
+   },
+   "scripts": {
+    "initialize": [
+     "variable.armor_stand.pose_index = 0;",
+     "variable.armor_stand.hurt_time = 0;",
+     "v.asm_show_compass = 0;",
+     "v.asm_show_chunk = 0;",
+     "v.asm_show_sphere = 0;",
+     "v.asm_show_slime = 0;",
+     "v.asm_show_guardian = 0;",
+     "v.asm_show_witch = 0;",
+     "v.asm_show_spawner = 0;",
+     "v.asm_show_outpost = 0;",
+     "v.asm_show_spider = 0;",
+     "v.asm_show_fps = 0;",
+     "v.asm_show_treasure = 0;",
+     "v.asm_show_sugarcane = 0;",
+     "v.asm_show_crop = 0;",
+     "v.asm_show_torch = 0;",
+     "v.asm_banner = 0;",
+     "v.asm_chunk_size = 0;",
+     "v.asm_yaw = 0;",
+     "v.asm_corner_x = 0;",
+     "v.asm_corner_y = 0;",
+     "v.asm_corner_z = 0;",
+     "v.asm_fps_hundreds = 0;",
+     "v.asm_fps_tens = 0;",
+     "v.asm_fps_units = 0;",
+     "variable.sl_done = 0;",
+     "variable.sl_cx = 0;",
+     "variable.sl_cz = 0;",
+     "variable.sl_ccx = 0;",
+     "variable.sl_ccz = 0;",
+     "variable.sl_m0 = 0;",
+     "variable.sl_m1 = 0;",
+     "variable.sl_m2 = 0;",
+     "v.asm_bx = 0;",
+     "v.asm_by = 0;",
+     "v.asm_bz = 0;",
+     "v.asm_dx = 0;",
+     "v.asm_dz = 0;",
+     "v.asm_fps = 0;"
+    ],
+    "pre_animation": [
+     "v.asm_banner = q.get_equipped_item_name('main_hand') == 'banner' || q.is_item_name_any('slot.weapon.mainhand', 'minecraft:banner');",
+     "v.asm_show_compass = v.asm_banner && variable.armor_stand.pose_index == 0;",
+     "v.asm_show_chunk = v.asm_banner && variable.armor_stand.pose_index >= 1 && variable.armor_stand.pose_index <= 3;",
+     "v.asm_chunk_size = math.clamp(variable.armor_stand.pose_index - 1, 0, 2);",
+     "v.asm_show_sphere = v.asm_banner && variable.armor_stand.pose_index == 4;",
+     "v.asm_show_slime = v.asm_banner && variable.armor_stand.pose_index == 5;",
+     "v.asm_show_guardian = v.asm_banner && variable.armor_stand.pose_index == 6;",
+     "v.asm_show_witch = v.asm_banner && variable.armor_stand.pose_index == 7;",
+     "v.asm_show_spawner = v.asm_banner && variable.armor_stand.pose_index == 8;",
+     "v.asm_show_outpost = v.asm_banner && variable.armor_stand.pose_index == 9;",
+     "v.asm_show_spider = v.asm_banner && variable.armor_stand.pose_index == 10;",
+     "v.asm_show_fps = v.asm_banner && variable.armor_stand.pose_index == 11;",
+     "v.asm_show_treasure = (q.get_equipped_item_name('main_hand') == 'filled_map' || q.is_item_name_any('slot.weapon.mainhand', 0, 'minecraft:filled_map'));",
+     "v.asm_show_sugarcane = (q.get_equipped_item_name('main_hand') == 'reeds' || q.get_equipped_item_name('main_hand') == 'sugar_cane' || q.is_item_name_any('slot.weapon.mainhand', 0, 'minecraft:reeds', 'minecraft:sugar_cane'));",
+     "v.asm_show_crop = (q.get_equipped_item_name('main_hand') == 'water_bucket' || q.is_item_name_any('slot.weapon.mainhand', 0, 'minecraft:water_bucket'));",
+     "v.asm_show_torch = (q.get_equipped_item_name('main_hand') == 'torch' || q.is_item_name_any('slot.weapon.mainhand', 0, 'minecraft:torch'));",
+     "v.asm_yaw = q.body_y_rotation;",
+     "v.asm_bx = math.floor(q.position(0)); v.asm_by = math.floor(q.position(1)); v.asm_bz = math.floor(q.position(2));",
+     "v.asm_dx = (v.asm_bx - math.floor(v.asm_bx / 16) * 16) * 16 + 8;",
+     "v.asm_dz = (v.asm_bz - math.floor(v.asm_bz / 16) * 16) * 16 + 8;",
+     "v.asm_corner_y = -(v.asm_by - math.floor(v.asm_by / 16) * 16) * 16;",
+     "v.asm_corner_x = -v.asm_dx * math.cos(v.asm_yaw) - v.asm_dz * math.sin(v.asm_yaw);",
+     "v.asm_corner_z = v.asm_dz * math.cos(v.asm_yaw) - v.asm_dx * math.sin(v.asm_yaw);",
+     "v.asm_fps = math.clamp(math.floor(1 / q.average_frame_time(30)), 0, 999);",
+     "v.asm_fps_hundreds = math.floor(v.asm_fps / 100);",
+     "v.asm_fps_tens = math.floor(v.asm_fps / 10) - v.asm_fps_hundreds * 10;",
+     "v.asm_fps_units = v.asm_fps - math.floor(v.asm_fps / 10) * 10;",
+     "variable.ta_x = ((query.position(0) - (math.floor(query.position(0) / 16) * 16)) * -16) + 128;",
+     "variable.ta_z = ((query.position(2) - ((math.floor(query.position(2) / 16) + 1) * 16)) * 16) + 128;",
+     "variable.ta_pivot = -query.body_y_rotation;",
+     "variable.ta_gy = 39 * 16 - query.position(1) * 16;",
+     "variable.sl_ccx = math.floor(math.floor(q.position(0)) / 16);",
+     "variable.sl_ccz = math.floor(math.floor(q.position(2)) / 16);"
+    ],
+    "animate": [
+     "controller.pose",
+     "controller.wiggling",
+     "controller.holding_heavy_core",
+     "asm_chunk",
+     "asm_compass",
+     "asm_sphere",
+     "asm_fps",
+     "slime_calc",
+     {
+      "asm_slime": "v.asm_show_slime"
+     },
+     {
+      "asm_guardian": "v.asm_show_guardian"
+     },
+     {
+      "asm_witch": "v.asm_show_witch"
+     },
+     {
+      "asm_outpost": "v.asm_show_outpost"
+     },
+     {
+      "asm_treasure": "v.asm_show_treasure"
+     }
+    ],
+    "should_update_bones_and_effects_offscreen": true
+   },
+   "geometry": {
+    "default": "geometry.asm.armor_stand_big",
+    "chunk": "geometry.asm.chunk",
+    "compass": "geometry.asm.compass",
+    "spawner_inner": "geometry.asm.spawner_inner",
+    "spawner_outer": "geometry.asm.spawner_outer",
+    "guardian": "geometry.asm.guardian",
+    "witch": "geometry.asm.witch",
+    "outpost": "geometry.asm.outpost",
+    "spider": "geometry.asm.spider",
+    "treasure": "geometry.asm.treasure",
+    "sugarcane": "geometry.asm.sugarcane",
+    "crop": "geometry.asm.crop",
+    "torch": "geometry.asm.torch",
+    "slime": "geometry.asm.slime",
+    "sphere_inner": "geometry.asm.sphere_inner",
+    "sphere_outer": "geometry.asm.sphere_outer",
+    "chunk3x3": "geometry.asm.chunk3x3",
+    "chunk5x5": "geometry.asm.chunk5x5",
+    "fps_label": "geometry.asm.fps_label",
+    "fps_hundreds": "geometry.asm.fps_hundreds",
+    "fps_tens": "geometry.asm.fps_tens",
+    "fps_units": "geometry.asm.fps_units"
+   },
+   "render_controllers": [
+    "controller.render.armor_stand",
+    {
+     "controller.render.asm.sphere_inner": "v.asm_show_sphere"
+    },
+    {
+     "controller.render.asm.sphere_outer": "v.asm_show_sphere"
+    },
+    {
+     "controller.render.asm.chunk": "v.asm_show_chunk"
+    },
+    {
+     "controller.render.asm.compass": "v.asm_show_compass"
+    },
+    {
+     "controller.render.asm.fps_label": "v.asm_show_fps"
+    },
+    {
+     "controller.render.asm.fps_hundreds": "v.asm_show_fps"
+    },
+    {
+     "controller.render.asm.fps_tens": "v.asm_show_fps"
+    },
+    {
+     "controller.render.asm.fps_units": "v.asm_show_fps"
+    },
+    {
+     "controller.render.asm.spawner_inner": "v.asm_show_spawner"
+    },
+    {
+     "controller.render.asm.spawner_outer": "v.asm_show_spawner"
+    },
+    {
+     "controller.render.asm.guardian": "v.asm_show_guardian"
+    },
+    {
+     "controller.render.asm.witch": "v.asm_show_witch"
+    },
+    {
+     "controller.render.asm.outpost": "v.asm_show_outpost"
+    },
+    {
+     "controller.render.asm.spider": "v.asm_show_spider"
+    },
+    {
+     "controller.render.asm.treasure": "v.asm_show_treasure"
+    },
+    {
+     "controller.render.asm.sugarcane": "v.asm_show_sugarcane"
+    },
+    {
+     "controller.render.asm.crop": "v.asm_show_crop"
+    },
+    {
+     "controller.render.asm.torch": "v.asm_show_torch"
+    },
+    {
+     "controller.render.asm.slime": "v.asm_show_slime"
+    }
+   ],
+   "enable_attachables": true
+  }
+ }
+}

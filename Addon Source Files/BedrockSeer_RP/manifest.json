@@ -1,0 +1,35 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "Bedrock Seer: Armor Stand Overlays",
+  "description": "Banner in a vanilla armor stand's hand + pose = chunk borders, slime chunks, spawn spheres, compass and more. Items in hand: map, sugar cane, water bucket, torch.",
+  "uuid": "40568668-7afb-5bf1-9ff2-75b312663adc",
+  "version": [
+   1,
+   1,
+   8
+  ],
+  "min_engine_version": [
+   1,
+   21,
+   130
+  ]
+ },
+ "modules": [
+  {
+   "type": "resources",
+   "uuid": "d42f8667-f3a1-5aa3-b0fc-96f14d94494d",
+   "version": [
+    1,
+    1,
+    2
+   ]
+  }
+ ],
+ "metadata": {
+  "authors": [
+   "Idea inspired by FoxyNoTail's Armor Stands & Markers (no files used)",
+   "Overlay models and formulas from BE Technical Resource Pack by camerin (MIT)"
+  ]
+ }
+}

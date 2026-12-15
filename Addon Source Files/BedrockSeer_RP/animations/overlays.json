@@ -1,0 +1,74 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.asm.chunk_follow": {
+   "loop": true,
+   "bones": {
+    "chunk": {
+     "rotation": [
+      0,
+      "-v.asm_yaw",
+      0
+     ],
+     "position": [
+      "v.asm_corner_x",
+      "v.asm_corner_y",
+      "v.asm_corner_z"
+     ]
+    }
+   }
+  },
+  "animation.asm.compass_follow": {
+   "loop": true,
+   "bones": {
+    "compass": {
+     "rotation": [
+      0,
+      "180 - v.asm_yaw",
+      0
+     ]
+    }
+   }
+  },
+  "animation.asm.sphere_spin": {
+   "loop": true,
+   "bones": {
+    "sphere_inner": {
+     "rotation": [
+      0,
+      "q.life_time * 5",
+      0
+     ]
+    },
+    "sphere_outer": {
+     "rotation": [
+      0,
+      "q.life_time * 2.5",
+      0
+     ]
+    }
+   }
+  },
+  "animation.asm.fps_spin": {
+   "loop": true,
+   "bones": {
+    "fps_label": {
+     "rotation": [
+      0,
+      "q.life_time * 5",
+      0
+     ],
+     "scale": 0.4
+    },
+    "fps_digit": {
+     "rotation": [
+      0,
+      "q.life_time * 5",
+      0
+     ],
+     "scale": 0.4
+    }
+   }
+  }
+ }
+}

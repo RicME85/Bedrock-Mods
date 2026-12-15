@@ -1,0 +1,18 @@
+{
+ "format_version": "1.8.0",
+ "render_controllers": {
+  "controller.render.asm.slime": {
+   "geometry": "Geometry.slime",
+   "materials": [
+    {
+     "*": "Material.tech"
+    }
+   ],
+   "textures": [
+    "Texture.slime"
+   ],
+   "ignore_lighting": true,
+   "light_color_multiplier": 1.5
+  }
+ }
+}

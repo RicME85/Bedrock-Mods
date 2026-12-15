@@ -1,0 +1,12 @@
+Bedrock Seer: Armor Stand Overlays
+
+- Idea and inspiration: FoxyNoTail, 'Armor Stands & Markers' (2022). No files, code or artwork from that pack are used.
+  See https://www.foxynotail.com/resource-packs/markers for the original.
+- Guardian, witch hut, pillager outpost, spider blocking, buried treasure, sugar cane, crop water and torch light overlays
+  (models, textures, alignment formulas), plus the larger-bounds armor stand: 'BE Technical Resource Pack' by camerin, MIT licence (see the licence file).
+- Slime chunk display: original code written for this pack from the published Bedrock slime-chunk algorithm
+  (reverse engineered by protolambda and jocopa3). Bedrock ChunkFinder by Gui64977 (GPL-3.0) was only used as inspiration; none of its code is included.
+- Original work for this pack: the chunk border, spawn sphere, spawner, compass and FPS models (tools/make_models.py), the chunk grid,
+  compass, digit, FPS and sphere textures (tools/make_models.py, tools/make_textures.py), the pack icon, the overlay animations and
+  render controllers, and the slime-chunk code.
+- The vanilla armor stand parts of entity/armor_stand.entity.json follow Mojang's own file (Mojang bedrock-samples).

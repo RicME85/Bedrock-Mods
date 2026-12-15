@@ -1,0 +1,9 @@
+This project is about "Bedrock Seer": a Minecraft Bedrock resource pack that turns a vanilla armor stand into overlay tools (chunk borders, slime chunks, mob-spawn spheres, compass, guardian/witch/outpost spots, etc.). Inspired by FoxyNoTail's "Armor Stands & Markers" (2022), made from scratch for the current game; none of its files are used.
+
+How I want you to work:
+- Explain things simply (ELI5), short and clear. Report progress often.
+- The project knowledge file PROJECT_KNOWLEDGE.md holds the design, the hard-won rules, the history and the current code. Read it before changing anything.
+- I work on Windows. The project lives at C:\Users\ricmb\Documents\GitHub\Bedrock-Mods\In Development\BedrockSeer (private source repo RicME85/Bedrock-Mods-Development; public downloads go to RicME85/Bedrock-Mods).
+- Never add a Molang expression you are not sure exists: one bad line makes the game drop the whole entity script silently.
+- Always ask me for the Content Log after a change (deploy.ps1 -Log copies it to logs\latest-content-log.txt).
+- FoxyNoTail's pack is credited as inspiration only. Never add files, code or art from it.

@@ -1,0 +1,485 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.asm.fps_label",
+    "texture_width": 112,
+    "texture_height": 16,
+    "visible_bounds_width": 4096,
+    "visible_bounds_height": 4096,
+    "visible_bounds_offset": [
+     0,
+     0.75,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "fps_label",
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -24,
+        48,
+        -24.1
+       ],
+       "size": [
+        48,
+        8,
+        8
+       ],
+       "uv": [
+        0,
+        0
+       ]
+      },
+      {
+       "origin": [
+        -24,
+        48,
+        -24.1
+       ],
+       "size": [
+        48,
+        8,
+        8
+       ],
+       "uv": [
+        0,
+        0
+       ],
+       "pivot": [
+        0,
+        0,
+        0
+       ],
+       "rotation": [
+        0,
+        90,
+        0
+       ]
+      },
+      {
+       "origin": [
+        -24,
+        48,
+        -24.1
+       ],
+       "size": [
+        48,
+        8,
+        8
+       ],
+       "uv": [
+        0,
+        0
+       ],
+       "pivot": [
+        0,
+        0,
+        0
+       ],
+       "rotation": [
+        0,
+        180,
+        0
+       ]
+      },
+      {
+       "origin": [
+        -24,
+        48,
+        -24.1
+       ],
+       "size": [
+        48,
+        8,
+        8
+       ],
+       "uv": [
+        0,
+        0
+       ],
+       "pivot": [
+        0,
+        0,
+        0
+       ],
+       "rotation": [
+        0,
+        270,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "description": {
+    "identifier": "geometry.asm.fps_hundreds",
+    "texture_width": 64,
+    "texture_height": 64,
+    "visible_bounds_width": 1024,
+    "visible_bounds_height": 1024,
+    "visible_bounds_offset": [
+     0,
+     0.75,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "fps_digit",
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -24,
+        32,
+        -24.1
+       ],
+       "size": [
+        16,
+        16,
+        8
+       ],
+       "uv": [
+        8,
+        24
+       ]
+      },
+      {
+       "origin": [
+        -24,
+        32,
+        -24.1
+       ],
+       "size": [
+        16,
+        16,
+        8
+       ],
+       "uv": [
+        8,
+        24
+       ],
+       "pivot": [
+        0,
+        0,
+        0
+       ],
+       "rotation": [
+        0,
+        90,
+        0
+       ]
+      },
+      {
+       "origin": [
+        -24,
+        32,
+        -24.1
+       ],
+       "size": [
+        16,
+        16,
+        8
+       ],
+       "uv": [
+        8,
+        24
+       ],
+       "pivot": [
+        0,
+        0,
+        0
+       ],
+       "rotation": [
+        0,
+        180,
+        0
+       ]
+      },
+      {
+       "origin": [
+        -24,
+        32,
+        -24.1
+       ],
+       "size": [
+        16,
+        16,
+        8
+       ],
+       "uv": [
+        8,
+        24
+       ],
+       "pivot": [
+        0,
+        0,
+        0
+       ],
+       "rotation": [
+        0,
+        270,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "description": {
+    "identifier": "geometry.asm.fps_tens",
+    "texture_width": 64,
+    "texture_height": 64,
+    "visible_bounds_width": 1024,
+    "visible_bounds_height": 1024,
+    "visible_bounds_offset": [
+     0,
+     0.75,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "fps_digit",
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -8,
+        32,
+        -24.1
+       ],
+       "size": [
+        16,
+        16,
+        8
+       ],
+       "uv": [
+        8,
+        24
+       ]
+      },
+      {
+       "origin": [
+        -8,
+        32,
+        -24.1
+       ],
+       "size": [
+        16,
+        16,
+        8
+       ],
+       "uv": [
+        8,
+        24
+       ],
+       "pivot": [
+        0,
+        0,
+        0
+       ],
+       "rotation": [
+        0,
+        90,
+        0
+       ]
+      },
+      {
+       "origin": [
+        -8,
+        32,
+        -24.1
+       ],
+       "size": [
+        16,
+        16,
+        8
+       ],
+       "uv": [
+        8,
+        24
+       ],
+       "pivot": [
+        0,
+        0,
+        0
+       ],
+       "rotation": [
+        0,
+        180,
+        0
+       ]
+      },
+      {
+       "origin": [
+        -8,
+        32,
+        -24.1
+       ],
+       "size": [
+        16,
+        16,
+        8
+       ],
+       "uv": [
+        8,
+        24
+       ],
+       "pivot": [
+        0,
+        0,
+        0
+       ],
+       "rotation": [
+        0,
+        270,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "description": {
+    "identifier": "geometry.asm.fps_units",
+    "texture_width": 64,
+    "texture_height": 64,
+    "visible_bounds_width": 1024,
+    "visible_bounds_height": 1024,
+    "visible_bounds_offset": [
+     0,
+     0.75,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "fps_digit",
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        8,
+        32,
+        -24.1
+       ],
+       "size": [
+        16,
+        16,
+        8
+       ],
+       "uv": [
+        8,
+        24
+       ]
+      },
+      {
+       "origin": [
+        8,
+        32,
+        -24.1
+       ],
+       "size": [
+        16,
+        16,
+        8
+       ],
+       "uv": [
+        8,
+        24
+       ],
+       "pivot": [
+        0,
+        0,
+        0
+       ],
+       "rotation": [
+        0,
+        90,
+        0
+       ]
+      },
+      {
+       "origin": [
+        8,
+        32,
+        -24.1
+       ],
+       "size": [
+        16,
+        16,
+        8
+       ],
+       "uv": [
+        8,
+        24
+       ],
+       "pivot": [
+        0,
+        0,
+        0
+       ],
+       "rotation": [
+        0,
+        180,
+        0
+       ]
+      },
+      {
+       "origin": [
+        8,
+        32,
+        -24.1
+       ],
+       "size": [
+        16,
+        16,
+        8
+       ],
+       "uv": [
+        8,
+        24
+       ],
+       "pivot": [
+        0,
+        0,
+        0
+       ],
+       "rotation": [
+        0,
+        270,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

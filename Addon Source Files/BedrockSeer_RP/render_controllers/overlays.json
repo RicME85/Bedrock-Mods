@@ -1,0 +1,172 @@
+{
+ "format_version": "1.8.0",
+ "render_controllers": {
+  "controller.render.asm.chunk": {
+   "arrays": {
+    "geometries": {
+     "Array.chunk_size": [
+      "Geometry.chunk",
+      "Geometry.chunk3x3",
+      "Geometry.chunk5x5"
+     ]
+    }
+   },
+   "geometry": "Array.chunk_size[v.asm_chunk_size]",
+   "materials": [
+    {
+     "*": "Material.npc"
+    }
+   ],
+   "textures": [
+    "Texture.chunk"
+   ]
+  },
+  "controller.render.asm.compass": {
+   "geometry": "Geometry.compass",
+   "materials": [
+    {
+     "*": "Material.npc"
+    }
+   ],
+   "textures": [
+    "Texture.compass"
+   ]
+  },
+  "controller.render.asm.sphere_inner": {
+   "geometry": "Geometry.sphere_inner",
+   "materials": [
+    {
+     "*": "Material.overlay"
+    }
+   ],
+   "textures": [
+    "Texture.sphere_inner"
+   ]
+  },
+  "controller.render.asm.sphere_outer": {
+   "geometry": "Geometry.sphere_outer",
+   "materials": [
+    {
+     "*": "Material.overlay"
+    }
+   ],
+   "textures": [
+    "Texture.sphere_outer"
+   ]
+  },
+  "controller.render.asm.spawner_inner": {
+   "geometry": "Geometry.spawner_inner",
+   "materials": [
+    {
+     "*": "Material.overlay"
+    }
+   ],
+   "textures": [
+    "Texture.sphere_inner"
+   ]
+  },
+  "controller.render.asm.spawner_outer": {
+   "geometry": "Geometry.spawner_outer",
+   "materials": [
+    {
+     "*": "Material.overlay"
+    }
+   ],
+   "textures": [
+    "Texture.sphere_outer"
+   ]
+  },
+  "controller.render.asm.fps_label": {
+   "geometry": "Geometry.fps_label",
+   "materials": [
+    {
+     "*": "Material.entity"
+    }
+   ],
+   "textures": [
+    "Texture.fps"
+   ]
+  },
+  "controller.render.asm.fps_hundreds": {
+   "geometry": "Geometry.fps_hundreds",
+   "materials": [
+    {
+     "*": "Material.entity"
+    }
+   ],
+   "textures": [
+    "Array.digit_tex[v.asm_fps_hundreds]"
+   ],
+   "arrays": {
+    "textures": {
+     "Array.digit_tex": [
+      "Texture.num_0",
+      "Texture.num_1",
+      "Texture.num_2",
+      "Texture.num_3",
+      "Texture.num_4",
+      "Texture.num_5",
+      "Texture.num_6",
+      "Texture.num_7",
+      "Texture.num_8",
+      "Texture.num_9"
+     ]
+    }
+   }
+  },
+  "controller.render.asm.fps_tens": {
+   "geometry": "Geometry.fps_tens",
+   "materials": [
+    {
+     "*": "Material.entity"
+    }
+   ],
+   "textures": [
+    "Array.digit_tex[v.asm_fps_tens]"
+   ],
+   "arrays": {
+    "textures": {
+     "Array.digit_tex": [
+      "Texture.num_0",
+      "Texture.num_1",
+      "Texture.num_2",
+      "Texture.num_3",
+      "Texture.num_4",
+      "Texture.num_5",
+      "Texture.num_6",
+      "Texture.num_7",
+      "Texture.num_8",
+      "Texture.num_9"
+     ]
+    }
+   }
+  },
+  "controller.render.asm.fps_units": {
+   "geometry": "Geometry.fps_units",
+   "materials": [
+    {
+     "*": "Material.entity"
+    }
+   ],
+   "textures": [
+    "Array.digit_tex[v.asm_fps_units]"
+   ],
+   "arrays": {
+    "textures": {
+     "Array.digit_tex": [
+      "Texture.num_0",
+      "Texture.num_1",
+      "Texture.num_2",
+      "Texture.num_3",
+      "Texture.num_4",
+      "Texture.num_5",
+      "Texture.num_6",
+      "Texture.num_7",
+      "Texture.num_8",
+      "Texture.num_9"
+     ]
+    }
+   }
+  }
+ }
+}

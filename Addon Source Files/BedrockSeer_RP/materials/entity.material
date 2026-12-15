@@ -1,0 +1,26 @@
+{
+ "materials": {
+  "version": "1.0.0",
+  "asm_overlay:entity": {
+   "+states": [
+    "Blending",
+    "DisableCulling",
+    "DisableDepthWrite"
+   ]
+  },
+  "asm_tech:entity_alphablend": {
+   "+defines": [
+    "COLOR_BASED"
+   ],
+   "-defines": [
+    "USE_OVERLAY"
+   ],
+   "+states": [
+    "Blending",
+    "DisableDepthWrite"
+   ],
+   "blendSrc": "SourceAlpha",
+   "blendDst": "One"
+  }
+ }
+}

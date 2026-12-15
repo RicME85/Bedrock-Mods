@@ -1,0 +1,18 @@
+{
+ "format_version": "1.8.0",
+ "render_controllers": {
+  "controller.render.asm.sugarcane": {
+   "geometry": "Geometry.sugarcane",
+   "materials": [
+    {
+     "*": "Material.tech"
+    }
+   ],
+   "ignore_lighting": true,
+   "light_color_multiplier": 1.5,
+   "textures": [
+    "Texture.sugarcane"
+   ]
+  }
+ }
+}

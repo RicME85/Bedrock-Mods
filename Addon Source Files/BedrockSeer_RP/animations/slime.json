@@ -1,0 +1,169 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.asm.slime": {
+   "loop": true,
+   "bones": {
+    "slime": {
+     "rotation": [
+      0,
+      "-v.asm_yaw",
+      0
+     ],
+     "position": [
+      "v.asm_corner_x",
+      0.5,
+      "v.asm_corner_z"
+     ]
+    },
+    "s0": {
+     "scale": "math.mod(math.floor(variable.sl_m0/1),2)"
+    },
+    "s1": {
+     "scale": "math.mod(math.floor(variable.sl_m0/2),2)"
+    },
+    "s2": {
+     "scale": "math.mod(math.floor(variable.sl_m0/4),2)"
+    },
+    "s3": {
+     "scale": "math.mod(math.floor(variable.sl_m0/8),2)"
+    },
+    "s4": {
+     "scale": "math.mod(math.floor(variable.sl_m0/16),2)"
+    },
+    "s5": {
+     "scale": "math.mod(math.floor(variable.sl_m0/32),2)"
+    },
+    "s6": {
+     "scale": "math.mod(math.floor(variable.sl_m0/64),2)"
+    },
+    "s7": {
+     "scale": "math.mod(math.floor(variable.sl_m0/128),2)"
+    },
+    "s8": {
+     "scale": "math.mod(math.floor(variable.sl_m0/256),2)"
+    },
+    "s9": {
+     "scale": "math.mod(math.floor(variable.sl_m0/512),2)"
+    },
+    "s10": {
+     "scale": "math.mod(math.floor(variable.sl_m0/1024),2)"
+    },
+    "s11": {
+     "scale": "math.mod(math.floor(variable.sl_m0/2048),2)"
+    },
+    "s12": {
+     "scale": "math.mod(math.floor(variable.sl_m0/4096),2)"
+    },
+    "s13": {
+     "scale": "math.mod(math.floor(variable.sl_m0/8192),2)"
+    },
+    "s14": {
+     "scale": "math.mod(math.floor(variable.sl_m0/16384),2)"
+    },
+    "s15": {
+     "scale": "math.mod(math.floor(variable.sl_m0/32768),2)"
+    },
+    "s16": {
+     "scale": "math.mod(math.floor(variable.sl_m0/65536),2)"
+    },
+    "s17": {
+     "scale": "math.mod(math.floor(variable.sl_m1/1),2)"
+    },
+    "s18": {
+     "scale": "math.mod(math.floor(variable.sl_m1/2),2)"
+    },
+    "s19": {
+     "scale": "math.mod(math.floor(variable.sl_m1/4),2)"
+    },
+    "s20": {
+     "scale": "math.mod(math.floor(variable.sl_m1/8),2)"
+    },
+    "s21": {
+     "scale": "math.mod(math.floor(variable.sl_m1/16),2)"
+    },
+    "s22": {
+     "scale": "math.mod(math.floor(variable.sl_m1/32),2)"
+    },
+    "s23": {
+     "scale": "math.mod(math.floor(variable.sl_m1/64),2)"
+    },
+    "s24": {
+     "scale": "math.mod(math.floor(variable.sl_m1/128),2)"
+    },
+    "s25": {
+     "scale": "math.mod(math.floor(variable.sl_m1/256),2)"
+    },
+    "s26": {
+     "scale": "math.mod(math.floor(variable.sl_m1/512),2)"
+    },
+    "s27": {
+     "scale": "math.mod(math.floor(variable.sl_m1/1024),2)"
+    },
+    "s28": {
+     "scale": "math.mod(math.floor(variable.sl_m1/2048),2)"
+    },
+    "s29": {
+     "scale": "math.mod(math.floor(variable.sl_m1/4096),2)"
+    },
+    "s30": {
+     "scale": "math.mod(math.floor(variable.sl_m1/8192),2)"
+    },
+    "s31": {
+     "scale": "math.mod(math.floor(variable.sl_m1/16384),2)"
+    },
+    "s32": {
+     "scale": "math.mod(math.floor(variable.sl_m1/32768),2)"
+    },
+    "s33": {
+     "scale": "math.mod(math.floor(variable.sl_m1/65536),2)"
+    },
+    "s34": {
+     "scale": "math.mod(math.floor(variable.sl_m2/1),2)"
+    },
+    "s35": {
+     "scale": "math.mod(math.floor(variable.sl_m2/2),2)"
+    },
+    "s36": {
+     "scale": "math.mod(math.floor(variable.sl_m2/4),2)"
+    },
+    "s37": {
+     "scale": "math.mod(math.floor(variable.sl_m2/8),2)"
+    },
+    "s38": {
+     "scale": "math.mod(math.floor(variable.sl_m2/16),2)"
+    },
+    "s39": {
+     "scale": "math.mod(math.floor(variable.sl_m2/32),2)"
+    },
+    "s40": {
+     "scale": "math.mod(math.floor(variable.sl_m2/64),2)"
+    },
+    "s41": {
+     "scale": "math.mod(math.floor(variable.sl_m2/128),2)"
+    },
+    "s42": {
+     "scale": "math.mod(math.floor(variable.sl_m2/256),2)"
+    },
+    "s43": {
+     "scale": "math.mod(math.floor(variable.sl_m2/512),2)"
+    },
+    "s44": {
+     "scale": "math.mod(math.floor(variable.sl_m2/1024),2)"
+    },
+    "s45": {
+     "scale": "math.mod(math.floor(variable.sl_m2/2048),2)"
+    },
+    "s46": {
+     "scale": "math.mod(math.floor(variable.sl_m2/4096),2)"
+    },
+    "s47": {
+     "scale": "math.mod(math.floor(variable.sl_m2/8192),2)"
+    },
+    "s48": {
+     "scale": "math.mod(math.floor(variable.sl_m2/16384),2)"
+    }
+   }
+  }
+ }
+}
