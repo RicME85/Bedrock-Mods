@@ -6,6 +6,10 @@ Minecraft **Bedrock Edition** add-ons by RicME85. This repository is for downloa
 
 ## Add-ons
 
+<p align="center">
+  <img src="images/bedrock-seer-logo.png" alt="Bedrock Seer logo" width="320">
+</p>
+
 ### <img src="images/bedrock-seer-icon.png" alt="" width="32"> Bedrock Seer: Armor Stand Overlays
 
 A resource pack that turns a **vanilla armor stand** into a set of in-world overlay tools. Put a **banner** in the stand's hand, then click the stand to change its pose. Each pose shows something different:
