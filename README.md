@@ -43,4 +43,4 @@ Needs a current version of Minecraft Bedrock (1.21.130 or newer).
 
 ## Licence
 
-No licence has been chosen yet. Until one is added, all rights are reserved.
+This project is **All Rights Reserved**. See [LICENSE](LICENSE). You may use the released packs in your own worlds and show them in videos, but please do not copy, edit or re-upload them. Overlays taken from camerin's BE Technical Resource Pack stay under their MIT licence.
