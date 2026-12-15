@@ -43,4 +43,4 @@ Needs a current version of Minecraft Bedrock (1.21.130 or newer).
 
 ## Licence
 
-All rights reserved unless stated otherwise. You're welcome to download and use the add-ons; please don't re-upload them elsewhere.
+No licence has been chosen yet. Until one is added, all rights are reserved.
